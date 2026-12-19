@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/WuYuanJie-211/the-pillow-s-alibi-one-funny-line-20261218/rank.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 [![reward](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/WuYuanJie-211/the-pillow-s-alibi-one-funny-line-20261218/reward.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 
-A pillow insists it did not cause the lateness: its owner drooled on it for six hours and called that a power nap. The entry is told in the pillow's own voice, ending on the power-nap fact.
+A pillow insists it did not cause the lateness: the phone logs show four alarms turned off at 7:12 AM while the owner hugged it like a life raft. The entry is told in the pillow's own voice, ending on the alarm fact.
 
 ## Entry
 
